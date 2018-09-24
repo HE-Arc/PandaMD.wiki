@@ -4,9 +4,9 @@
 * Ajout d'un contenu markdown (interprété) à son compte
 * Affichage des fichiers markdown de son compte
 * Edition des fichiers markdown de notre compte
-* Création d'une queue manager
-* Ajout d'une animation d'attente pendant la génération du fichier pdf (ou notification une fois terminé)
 * Ajout des options yaml pour pandoc (pages de titres, table des matières, en-tête, ...)
+* Ajout d'une animation d'attente pendant la génération du fichier pdf (ou notification une fois terminé)
+* Création d'une queue manager
 
 # Objectifs secondaire
 * Sauvegarde du fichier pendant l'édition (toutes les x secondes et/ou tous les mots complets)
