@@ -1,5 +1,5 @@
 Maquette de l'édition de fichier markdown
-![](https://i.imgur.com/afhuxeT.png)
+![](https://i.imgur.com/eS4T1ds.png)
 
 Maquette du fil d'actualité
 ![](https://i.imgur.com/A1YDMqw.png)
