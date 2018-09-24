@@ -19,3 +19,4 @@
 * Fil d'actualité avec les derniers fichiers édités par les utilisateurs suivis
 * Partages de dossier (autre utilisateur peut créer un fichier)
 * Télécharger un dossier et tous son contenu (fichier et sous-dossiers) dans une archive zip (backup)
+* Recherche par titre et/ou par contenu
