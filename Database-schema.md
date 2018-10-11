@@ -1,10 +1,10 @@
-# Schéma
+# Schema
 ![](https://i.imgur.com/91FWMC4.png)
 
 ## Old
 ![](https://i.imgur.com/zb5UFKh.png)
 
-# Fichier SQL généré par le schéma
+# SQL
 ```sql
 CREATE TABLE "user" (
 	"id" serial NOT NULL,
