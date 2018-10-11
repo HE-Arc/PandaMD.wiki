@@ -1,12 +1,12 @@
-Maquette de l'édition de fichier markdown
+Markdown edition page
 ![](https://i.imgur.com/eS4T1ds.png)
 
-Maquette du fil d'actualité
+User activity page
 ![](https://i.imgur.com/A1YDMqw.png)
 
-Maquette des dossiers
+Folders page
 ![](https://i.imgur.com/p4G1IZL.png)
 
-Maquette de login
+Login page
 ![](https://i.imgur.com/WjbcQTc.png)
 
