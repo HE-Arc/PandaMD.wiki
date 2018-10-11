@@ -1,0 +1,1 @@
+[API imgur](https://apidocs.imgur.com/) Imgur API to upload user images

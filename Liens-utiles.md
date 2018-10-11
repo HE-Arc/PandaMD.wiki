@@ -1,1 +1,0 @@
-[API imgur](https://apidocs.imgur.com/) api a utiliser pour envoyer les photos sur un serveur en ligne
